@@ -1,0 +1,65 @@
+1 - Instalar o vite
+===================
+npm create vite@latest
+
+Project Name : LoginRegister 
+Pasta : LoginRegister
+React + javascript
+
+2 - Instalar pacotes adicionais
+===============================
+npm install react-router react-hook-form @hookform/resolvers yup
+
+3-Instalar o tailwind.css
+=========================
+npm install tailwindcss @tailwindcss/vite
+
+4-Ajustar o arquivo vite.config.js 
+==================================
+
+import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineConfig({
+  plugins: [
+    tailwindcss(),
+  ],
+})
+
+5-Incluir no arquivo principal CSS o comando abaixo:
+====================================================
+@import "tailwindcss";
+
+6-Efetuar a limpesa da instalação preparando para o novo projeto
+================================================================
+a. zerar index.css e incluir comando: @import "tailwindcss";
+b. delete App.css
+c. limpar App.jsx e criar modelo com comando rfce
+d. mudar a forma da exportação
+e. excluir pasta assets
+f. excluir pasta public
+
+7-Ajustar o html para incluir o tailwindcss
+===========================================
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+  <link href="/src/style.css" rel="stylesheet">                               (incluir esta linha)
+</head>
+<body>
+  <h1 class="text-3xl font-bold underline">                                   (incluir o bloco h1)
+    Hello world!
+  </h1>
+</body>
+</html>
+
+8-incluir no maix.jsx o comando do BrowserRouter
+================================================
+    import (BrowserRouter) from "react-router"
+
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>    
